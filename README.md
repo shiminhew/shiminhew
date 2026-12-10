@@ -1,4 +1,5 @@
 ## Hi there 👋
+Hello! My name is Shi Min. I am currently pursuing a Bachelor of Science in Information Systems at Singapore Management University.
 
 <!--
 **shiminhew/shiminhew** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
